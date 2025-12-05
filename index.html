@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebuah Pesan Untukmu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BABAK 1: PEMBUKAAN -->
+    <section id="hero" class="full-screen">
+        <h1 class="reveal">4angel.</h1>
+        <p class="reveal" data-delay="500">open, if you care.</p>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- GERBANG 1 -->
+    <section id="gate-1" class="gate">
+        <form class="puzzle-form reveal" data-puzzle="1">
+            <!-- TODO: Ganti dengan pertanyaan personal Anda -->
+            <label for="puzzle-1-input">standing on the table.</label>
+            <input type="text" id="puzzle-1-input" class="puzzle-input" autocomplete="off">
+            <button type="submit">OPEN</button>
+        </form>
+    </section>
+
+    <!-- BABAK 2: ANIMASI KENANGAN (Terkunci) -->
+    <section id="memories" class="locked">
+        <h2 class="reveal">thank you, you are really smart. I really appreciate your concern.</h2>
+        <canvas id="particle-canvas" class="reveal" data-delay="500"></canvas>
+        <p class="canvas-subtext reveal" data-delay="1000">AND...</p>
+    </section>
+
+    <!-- JEMBATAN NARATIF -->
+    <section id="bridge" class="gate locked">
+        <p class="reveal">...hope you understand</p>
+    </section>
+
+    <!-- BABAK 3: PESAN INTI (Terkunci) -->
+    <section id="message" class="locked">
+        <div class="message-container">
+            <h2 class="reveal">Goodbye, my darlin.</h2>
+            <!-- TODO: Tulis pesan utama Anda di sini. -->
+            <p class="reveal">
+            I write this with a trembling hand,
+not because my longing has faded,
+but because I finally understand
+that wanting you is not the same
+as being allowed to stay.    
+            </p>
+            <p class="reveal">
+            We once walked the same road,
+eyes fixed on the same horizon,
+whispering to the universe
+to give us just one more chance.
+But time has its own geometry,
+and fate does not always bend
+for two hearts trying to hold on.   
+            </p>
+            <p class="reveal">
+            I would choose you, again and again.
+in quieter versions of this life,
+in softer timelines where the world is kind.
+But here, in this reality,
+there are distances I cannot shrink,
+truths we can no longer ignore,
+and wounds that deepen
+each time we try to pretend
+we are still the same.
+            </p>
+            <p class="reveal">
+            So I let you go, my love.
+            not because my heart has diminished,
+not because my hope has withered,
+but because I care for you too deeply
+to keep pulling you into a story
+that no longer knows how to save us.
+            <p>
+            <p class="reveal">
+                And if someday our paths cross again,
+with steadier hearts and quieter scars,
+perhaps we will greet each other
+with something other than ache.
+            </p>
+        </div>
+    </section>
+
+    <!-- BABAK 4: PELEPASAN (Terkunci) -->
+    <section id="farewell" class="full-screen locked">
+        <h2 class="reveal">Goodbye, my sweety</h2>
+        <p class="reveal" data-delay="500">
+Thank you for being a home
+even if I was only meant to stay
+for a little while.</p>
+        <button id="final-button" class="reveal" data-delay="1000">bye.</button>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
